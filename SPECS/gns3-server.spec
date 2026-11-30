@@ -3,10 +3,10 @@
 %define gns3server_version 3.0.6
 %define gns3server gns3-server-%{gns3server_version}
 
-%define dynamips_version 0.2.25
+%define dynamips_version 0.2.26
 %define dynamips dynamips-%{dynamips_version}
 
-%define ubridge_version 1.3.2
+%define ubridge_version 1.3.3
 %define ubridge ubridge-%{ubridge_version}
 
 %define vpcs_version 0.8.5
@@ -29,7 +29,7 @@
 
 Name: gns3-server-30z
 Version: %{gns3server_version}
-Release: 13%{?dist}.zenetys
+Release: 14%{?dist}.zenetys
 Summary: Graphical Network Simulator 3
 
 License: GPLv3
